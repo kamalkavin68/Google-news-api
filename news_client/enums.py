@@ -1,0 +1,11 @@
+from enum import Enum
+
+class NewsTopic(Enum):
+    TECHNOLOGY = "TECHNOLOGY"
+    BUSINESS = "BUSINESS"
+    ENTERTAINMENT = "ENTERTAINMENT"
+    SPORTS = "SPORTS"
+    SCIENCE = "SCIENCE"
+    HEALTH = "HEALTH"
+    WORLD = "WORLD"
+    NATION = "NATION"
